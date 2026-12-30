@@ -30,7 +30,6 @@ interests:
   - Model Context Protocol (MCP)
   - Retrieval Augmented Generation (RAG)
   - Backend Engineering
-mission: Build useful AI products that solve real problems.
 ```
 
 ## `[ INVENTORY / TECH STACK ]`
@@ -51,9 +50,7 @@ mission: Build useful AI products that solve real problems.
 
 ## `[ ACTIVE MISSIONS / PROJECTS ]`
 
-### `01. TWIGGY GENIE`
-
-<kbd>STATUS: DEPLOYED</kbd> <kbd>AI AGENT</kbd>
+### `01. GENIE`
 
 ```text
 > Building an AI-powered food ordering assistant.
@@ -66,12 +63,9 @@ mission: Build useful AI products that solve real problems.
 
 **STACK:** Python · FastAPI · PostgreSQL · MCP · LangGraph · React · TypeScript
 
-- [LIVE DEMO](https://genie-ashen-chi.vercel.app/)
 - [SOURCE CODE](https://github.com/TheSushantKumbhar/Genie)
 
 ### `02. GET-ME-HIRED`
-
-<kbd>STATUS: DEPLOYED</kbd> <kbd>VOICE AI</kbd>
 
 ```text
 > Building an AI-powered interview practice platform.
@@ -83,7 +77,6 @@ mission: Build useful AI products that solve real problems.
 
 **STACK:** Python · Flask · React · LiveKit · PostgreSQL · AI
 
-- [LIVE DEMO](https://main.d1sf31qh44ftsn.amplifyapp.com/)
 - [SOURCE CODE](https://github.com/aditya-sutar-45/get-me-hired-alphabyte)
 
 ### `03. PANEL.AI`
@@ -101,40 +94,11 @@ mission: Build useful AI products that solve real problems.
 
 - [SOURCE CODE](https://github.com/TheSushantKumbhar/Panel.ai)
 
-## `[ CURRENT OBJECTIVES ]`
-
-```bash
-$ cat objectives.txt
-
-[+] Learning and building with Python
-[+] Exploring Agentic AI and MCP
-[+] Developing practical GenAI applications
-[+] Improving backend and system design skills
-[+] Looking for AI / Python engineering opportunities
-```
 
 ## `[ CONTRIBUTION ACTIVITY ]`
 
 ![Contribution Snake](https://raw.githubusercontent.com/TheSushantKumbhar/TheSushantKumbhar/output/github-snake-dark.svg)
 
-## `[ CONNECT TO PLAYER ]`
-
-```bash
-$ ./connect.sh
-```
-
-- **GitHub:** [TheSushantKumbhar](https://github.com/TheSushantKumbhar)
 - **LinkedIn:** [ADD YOUR LINKEDIN URL]
-
-```text
-┌──────────────────────────────────────────────────────────┐
-│  CONNECTION ESTABLISHED                                  │
-│  STATUS: OPEN TO COLLABORATION                           │
-│                                                          │
-│  "BUILD. BREAK. LEARN. REPEAT."                          │
-└──────────────────────────────────────────────────────────┘
-
-root@sushant:~$ _
-```
 
 ![Footer](https://capsule-render.vercel.app/api?type=rect&color=0:050805,100:102B14&height=45&section=footer&text=SYSTEM%20ONLINE%20%E2%80%A2%20KEEP%20BUILDING&fontColor=39FF14&fontSize=12&animation=fadeIn)
