@@ -28,8 +28,6 @@ jobs:
       - name: Install Pillow
         run: pip install pillow
       - name: Regenerate card with contribution activity
-        env:
-          GH_TOKEN: ${{ secrets.PROFILE_TOKEN }}
         run: python scripts/make_card.py
       - name: Commit updated card
         run: |

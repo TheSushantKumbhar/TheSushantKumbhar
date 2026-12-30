@@ -2,8 +2,8 @@
 import datetime
 import json
 import math
-import os
 import random
+import re
 import urllib.request
 from pathlib import Path
 
@@ -15,28 +15,7 @@ FONT_PATH = ASSETS / "fonts" / "PressStart2P-Regular.ttf"
 DATA_PATH = ASSETS / "contributions.json"
 OUT_PATH = ASSETS / "banner.gif"
 
-GRAPHQL_URL = "https://api.github.com/graphql"
-PUBLIC_API_URL = "https://github-contributions-api.jogruber.de/v4/TheSushantKumbhar?y=last"
-
-GRAPHQL_QUERY = """
-query {
-  viewer {
-    login
-    contributionsCollection {
-      contributionCalendar {
-        totalContributions
-        weeks {
-          contributionDays {
-            date
-            contributionCount
-          }
-        }
-      }
-      restrictedContributionsCount
-    }
-  }
-}
-"""
+CONTRIBUTIONS_URL = "https://github.com/users/TheSushantKumbhar/contributions"
 
 W, H = 600, 280
 SCALE = 2
@@ -51,59 +30,31 @@ CELL = 7
 CELL_GAP = 2
 GRID_Y = 126
 
+DAY_RE = re.compile(
+    r'data-date="(\d{4}-\d{2}-\d{2})"[^>]*?data-level="(\d)"[^>]*?>.*?</td>\s*'
+    r'<tool-tip[^>]*>(.*?)</tool-tip>',
+    re.S,
+)
 
-def fetch_graphql(token):
-    body = json.dumps({"query": GRAPHQL_QUERY}).encode()
-    req = urllib.request.Request(
-        GRAPHQL_URL,
-        data=body,
-        method="POST",
-        headers={
-            "Authorization": f"Bearer {token}",
-            "Content-Type": "application/json",
-            "User-Agent": "profile-banner-updater",
-        },
-    )
+
+def fetch_github_public():
+    req = urllib.request.Request(CONTRIBUTIONS_URL, headers={"User-Agent": "Mozilla/5.0"})
     with urllib.request.urlopen(req, timeout=30) as resp:
-        payload = json.loads(resp.read().decode())
-    if payload.get("errors"):
-        raise RuntimeError(f"GraphQL errors: {payload['errors']}")
-    viewer = payload["data"]["viewer"]
-    cal = viewer["contributionsCollection"]["contributionCalendar"]
+        html = resp.read().decode()
     days = []
-    for week in cal["weeks"]:
-        for day in week["contributionDays"]:
-            days.append({"date": day["date"], "count": day["contributionCount"]})
+    for m in DAY_RE.finditer(html):
+        date_s, level_s, tip = m.groups()
+        cm = re.match(r"^(\d+)", tip.strip())
+        count = int(cm.group(1)) if cm else 0
+        days.append({"date": date_s, "count": count, "level": int(level_s)})
+    if not days:
+        raise RuntimeError("could not parse contribution calendar from GitHub")
     days.sort(key=lambda d: d["date"])
-    today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
-    days = [d for d in days if d["date"] <= today]
-    return {
-        "source": "github-graphql",
-        "account": viewer["login"],
-        "calendar_total": cal["totalContributions"],
-        "restricted": viewer["contributionsCollection"]["restrictedContributionsCount"],
-        "days": days,
-    }
-
-
-def fetch_public():
-    req = urllib.request.Request(PUBLIC_API_URL, headers={"User-Agent": "Mozilla/5.0"})
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        data = json.loads(resp.read().decode())
-    days = [{"date": c["date"], "count": c["count"]} for c in data["contributions"]]
-    return {"source": "public-api", "account": "TheSushantKumbhar", "days": days}
+    return {"source": "github-public", "days": days}
 
 
 def fetch_data():
-    token = os.environ.get("GH_TOKEN") or os.environ.get("PROFILE_TOKEN") or ""
-    if token:
-        data = fetch_graphql(token)
-    elif os.environ.get("GITHUB_ACTIONS"):
-        raise RuntimeError("PROFILE_TOKEN secret is not configured or is empty")
-    else:
-        print("warning: no GH_TOKEN; using public contribution data")
-        data = fetch_public()
-
+    data = fetch_github_public()
     counts = {d["date"]: d["count"] for d in data["days"]}
     data["total"] = sum(counts.values())
 
@@ -176,7 +127,12 @@ def render(data):
     for col, day, contrib in grid:
         x = grid_x + col * (CELL + CELL_GAP)
         yy = GRID_Y + day * (CELL + CELL_GAP)
-        level = 0 if contrib is None else level_for(contrib["count"], max_count)
+        if contrib is None:
+            level = 0
+        else:
+            level = contrib.get("level")
+            if level is None:
+                level = level_for(contrib["count"], max_count)
         d.rectangle([x, yy, x + CELL - 1, yy + CELL - 1], fill=LEVEL_COLORS[level])
 
     for x in range(40, W - 40, 8):
