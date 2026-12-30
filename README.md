@@ -1,59 +1,140 @@
-# 🕹️ PLAYER 1: SUSHANT KUMBHAR
+![Matrix Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=39FF14&center=true&vCenter=true&width=800&height=55&lines=AI+ENGINEER+IN+PROGRESS;BUILDING+INTELLIGENT+SYSTEMS;PYTHON+%7C+GENAI+%7C+AGENTIC+AI)
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=12&duration=3000&pause=1000&color=39FF14&center=true&vCenter=true&width=700&height=60&lines=AI+ENGINEER+IN+PROGRESS;BUILDING+INTELLIGENT+SYSTEMS;PYTHON+%7C+GENAI+%7C+AGENTS](https://readme-typing-svg.demolab.com?font=Press+Start+2P\&size=12\&duration=3000\&pause=1000\&color=39FF14\&center=true\&vCenter=true\&width=700\&height=60\&lines=AI+ENGINEER+IN+PROGRESS;BUILDING+INTELLIGENT+SYSTEMS;PYTHON+%7C+GENAI+%7C+AGENTS)" />
-\</p>
+![Terminal Banner](https://capsule-render.vercel.app/api?type=rect&color=0:050805,50:0B1F0E,100:102B14&height=100&section=header&text=SYSTEM%20ONLINE&fontSize=30&fontColor=39FF14&animation=fadeIn&fontAlignY=55)
 
-\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:111827,100:312e81&height=8&section=header](https://capsule-render.vercel.app/api?type=rect\&color=0:111827,100:312e81\&height=8\&section=header)" width="100%" /> \</p>
+# `PLAYER 1: SUSHANT KUMBHAR`
 
 ```text
-╔══════════════════════════════════════════╗
-║              PLAYER PROFILE              ║
-╠══════════════════════════════════════════╣
-║  NAME       : Sushant Kumbhar             ║
-║  CLASS      : AI / GENAI DEVELOPER        ║
-║  LOCATION   : INDIA                       ║
-║  STATUS     : BUILDING SOMETHING NEW      ║
-║  CURRENT XP : LEARNING + BUILDING         ║
-╚══════════════════════════════════════════╝
+┌──────────────────────────────────────────────────────────┐
+│                    PLAYER PROFILE                        │
+├──────────────────────────────────────────────────────────┤
+│  NAME       : Sushant Kumbhar                            │
+│  CLASS      : AI / GENAI DEVELOPER                       │
+│  LOCATION   : INDIA                                      │
+│  STATUS     : BUILDING SOMETHING NEW                     │
+│  CURRENT XP : LEARNING + BUILDING                        │
+└──────────────────────────────────────────────────────────┘
 ```
 
-### [ ABOUT THE PLAYER ]
+## `[ ABOUT THE PLAYER ]`
 
-- 🎓 CS & Business Systems undergraduate.
-- 🤖 Interested in AI Engineering, GenAI and Agentic Systems.
-- 🐍 Building backend systems with Python and FastAPI.
-- 🔬 Exploring MCP, LangGraph, RAG and LLM applications.
-- 🎯 Mission: Build useful AI products that solve real problems.
+```yaml
+name: Sushant Kumbhar
+role: AI / GenAI Developer
+education:
+  - B.Tech, Computer Science & Business Systems
+  - BS, Data Science and Applications — IIT Madras
+interests:
+  - Agentic AI
+  - Large Language Models
+  - Model Context Protocol (MCP)
+  - Retrieval Augmented Generation (RAG)
+  - Backend Engineering
+mission: Build useful AI products that solve real problems.
+```
 
-### [ INVENTORY / TECH STACK ]
+## `[ INVENTORY / TECH STACK ]`
 
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=python,fastapi,flask,react,ts,postgres,docker,git,github,linux&theme=dark](https://skillicons.dev/icons?i=python,fastapi,flask,react,ts,postgres,docker,git,github,linux\&theme=dark)" /> \</p>
+```text
+┌─ LANGUAGES ───────────────────────────────────────────────┐
+│  Python       JavaScript       SQL                       │
+├─ BACKEND ─────────────────────────────────────────────────┤
+│  FastAPI      Flask            REST APIs                 │
+├─ AI ENGINEERING ──────────────────────────────────────────┤
+│  LangGraph    MCP              RAG       LLMs             │
+├─ DATABASES ───────────────────────────────────────────────┤
+│  PostgreSQL   Pinecone         Neon                       │
+├─ TOOLS ────────────────────────────────────────────────────┤
+│  Docker       Git              Linux     GitHub           │
+└───────────────────────────────────────────────────────────┘
+```
 
-### [ QUESTS / FEATURED PROJECTS ]
+## `[ ACTIVE MISSIONS / PROJECTS ]`
 
-**01. TWIGGY GENIE — AI FOOD ORDERING AGENT**
+### `01. TWIGGY GENIE`
 
-AI-powered food ordering through MCP, LangGraph and FastAPI.
+<kbd>STATUS: DEPLOYED</kbd> <kbd>AI AGENT</kbd>
 
-[Live Demo](https://genie-ashen-chi.vercel.app/) | [Source Code](https://github.com/TheSushantKumbhar/Genie)
+```text
+> Building an AI-powered food ordering assistant.
+> FastAPI + PostgreSQL commerce backend.
+> Remote MCP server with 8 typed tools.
+> LangGraph agent interacting with MCP tools.
+> Secure user authentication and order workflows.
+> Streaming chat and live order tracking.
+```
 
-**02. GET ME HIRED — AI INTERVIEW AGENT**
+**STACK:** Python · FastAPI · PostgreSQL · MCP · LangGraph · React · TypeScript
 
-Real-time AI interview practice with voice interaction and feedback.
+- [LIVE DEMO](https://genie-ashen-chi.vercel.app/)
+- [SOURCE CODE](https://github.com/TheSushantKumbhar/Genie)
 
-[Live Demo](https://main.d1sf31qh44ftsn.amplifyapp.com/)
+### `02. GET-ME-HIRED`
 
-### [ PLAYER STATISTICS ]
+<kbd>STATUS: DEPLOYED</kbd> <kbd>VOICE AI</kbd>
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=TheSushantKumbhar&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0D1117](https://github-readme-stats.vercel.app/api?username=TheSushantKumbhar\&show_icons=true\&theme=chartreuse-dark\&hide_border=true\&bg_color=0D1117)" height="160" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=TheSushantKumbhar&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0D1117](https://github-readme-stats.vercel.app/api/top-langs/?username=TheSushantKumbhar\&layout=compact\&theme=chartreuse-dark\&hide_border=true\&bg_color=0D1117)" height="160" /> \</p>
+```text
+> Building an AI-powered interview practice platform.
+> Real-time voice-based interview experience.
+> LiveKit-powered voice communication.
+> Speech-to-text and AI-driven interview feedback.
+> Designed to help candidates prepare for interviews.
+```
 
-### [ CONTRIBUTION MAP ]
+**STACK:** Python · Flask · React · LiveKit · PostgreSQL · AI
 
-\<p align="center">   \<img src="[https://raw.githubusercontent.com/TheSushantKumbhar/TheSushantKumbhar/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/TheSushantKumbhar/TheSushantKumbhar/output/github-contribution-grid-snake-dark.svg)" width="100%" /> \</p>
+- [LIVE DEMO](https://main.d1sf31qh44ftsn.amplifyapp.com/)
+- [SOURCE CODE](https://github.com/aditya-sutar-45/get-me-hired-alphabyte)
 
-### [ CONNECT ]
+### `03. PANEL.AI`
 
-\<p align="center">   \<a href="[https://github.com/TheSushantKumbhar](https://github.com/TheSushantKumbhar)">GITHUB\</a> •   \<a href="[https://www.linkedin.com/](https://www.linkedin.com/)">LINKEDIN\</a> \</p>
+<kbd>STATUS: IN DEVELOPMENT</kbd> <kbd>MULTI-AGENT AI</kbd>
 
-\<p align="center">   \<code>PRESS START TO COLLABORATE\_\</code> \</p>
+```text
+> Exploring multi-agent deliberation systems.
+> Planner agent for dynamic task decomposition.
+> Query analysis and agent coordination.
+> Working towards structured multi-agent consensus.
+```
+
+**STACK:** Python · LangGraph · LLMs · Agentic AI
+
+- [SOURCE CODE](https://github.com/TheSushantKumbhar/Panel.ai)
+
+## `[ CURRENT OBJECTIVES ]`
+
+```bash
+$ cat objectives.txt
+
+[+] Learning and building with Python
+[+] Exploring Agentic AI and MCP
+[+] Developing practical GenAI applications
+[+] Improving backend and system design skills
+[+] Looking for AI / Python engineering opportunities
+```
+
+## `[ CONTRIBUTION ACTIVITY ]`
+
+![Contribution Snake](https://raw.githubusercontent.com/TheSushantKumbhar/TheSushantKumbhar/output/github-snake-dark.svg)
+
+## `[ CONNECT TO PLAYER ]`
+
+```bash
+$ ./connect.sh
+```
+
+- **GitHub:** [TheSushantKumbhar](https://github.com/TheSushantKumbhar)
+- **LinkedIn:** [ADD YOUR LINKEDIN URL]
+
+```text
+┌──────────────────────────────────────────────────────────┐
+│  CONNECTION ESTABLISHED                                  │
+│  STATUS: OPEN TO COLLABORATION                           │
+│                                                          │
+│  "BUILD. BREAK. LEARN. REPEAT."                          │
+└──────────────────────────────────────────────────────────┘
+
+root@sushant:~$ _
+```
+
+![Footer](https://capsule-render.vercel.app/api?type=rect&color=0:050805,100:102B14&height=45&section=footer&text=SYSTEM%20ONLINE%20%E2%80%A2%20KEEP%20BUILDING&fontColor=39FF14&fontSize=12&animation=fadeIn)
