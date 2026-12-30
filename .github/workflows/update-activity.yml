@@ -1,4 +1,4 @@
-name: Update profile banner
+name: Update contribution activity
 
 on:
   schedule:
@@ -6,14 +6,14 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - "scripts/make_banner.py"
-      - ".github/workflows/update-banner.yml"
+      - "scripts/make_activity.py"
+      - ".github/workflows/update-activity.yml"
 
 permissions:
   contents: write
 
 jobs:
-  update-banner:
+  update-activity:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -22,11 +22,11 @@ jobs:
           python-version: "3.12"
       - name: Install Pillow
         run: pip install pillow
-      - name: Regenerate animated banner
-        run: python scripts/make_banner.py
-      - name: Commit updated banner
+      - name: Regenerate contribution activity card
+        run: python scripts/make_activity.py
+      - name: Commit updated activity card
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/banner.gif assets/contributions.json
-          git diff --cached --quiet || (git commit -m "chore: refresh contribution activity banner" && git push)
+          git add assets/activity.gif assets/contributions.json
+          git diff --cached --quiet || (git commit -m "chore: refresh contribution activity card" && git push)
