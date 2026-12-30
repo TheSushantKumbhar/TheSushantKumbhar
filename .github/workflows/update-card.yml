@@ -1,19 +1,24 @@
-name: Update contribution activity
+name: Update profile card
 
 on:
   schedule:
-    - cron: "15 0 * * *"
+    - cron: "*/15 * * * *"
   workflow_dispatch:
   push:
     paths:
-      - "scripts/make_activity.py"
-      - ".github/workflows/update-activity.yml"
+      - "README.md"
+      - "scripts/make_card.py"
+      - ".github/workflows/update-card.yml"
 
 permissions:
   contents: write
 
+concurrency:
+  group: update-profile-card
+  cancel-in-progress: true
+
 jobs:
-  update-activity:
+  update-card:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -22,11 +27,13 @@ jobs:
           python-version: "3.12"
       - name: Install Pillow
         run: pip install pillow
-      - name: Regenerate contribution activity card
-        run: python scripts/make_activity.py
-      - name: Commit updated activity card
+      - name: Regenerate card with contribution activity
+        env:
+          GH_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+        run: python scripts/make_card.py
+      - name: Commit updated card
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/activity.gif assets/contributions.json
+          git add assets/banner.gif assets/contributions.json
           git diff --cached --quiet || (git commit -m "chore: refresh contribution activity card" && git push)
