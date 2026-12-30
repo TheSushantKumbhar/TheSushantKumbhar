@@ -99,7 +99,7 @@ def fetch_data():
     if token:
         data = fetch_graphql(token)
     elif os.environ.get("GITHUB_ACTIONS"):
-        raise SystemExit("PROFILE_TOKEN secret is not configured")
+        raise RuntimeError("PROFILE_TOKEN secret is not configured or is empty")
     else:
         print("warning: no GH_TOKEN; using public contribution data")
         data = fetch_public()
