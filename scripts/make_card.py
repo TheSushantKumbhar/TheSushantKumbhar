@@ -272,4 +272,12 @@ def render(data):
 
 
 if __name__ == "__main__":
-    render(fetch_data())
+    error_path = ASSETS / "error.txt"
+    try:
+        render(fetch_data())
+        error_path.unlink(missing_ok=True)
+    except Exception:
+        import traceback
+
+        error_path.write_text(traceback.format_exc())
+        raise
