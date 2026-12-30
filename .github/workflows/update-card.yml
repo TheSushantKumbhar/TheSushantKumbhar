@@ -37,12 +37,3 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/banner.gif assets/contributions.json
           git diff --cached --quiet || (git commit -m "chore: refresh contribution activity card" && git push)
-      - name: Publish error details
-        if: failure()
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if [ -f assets/error.txt ]; then
-            git add assets/error.txt
-            git commit -m "chore: capture profile card update error" && git push || true
-          fi
